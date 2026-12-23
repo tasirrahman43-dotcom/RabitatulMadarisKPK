@@ -19,10 +19,6 @@ dependencyResolutionManagement {
   repositories {
     google()
     mavenCentral()
-  }
-}
-
-rootProject.name = "Rabitatul Madaris KPK"
-
+  rootProject.name="RabitatulMadarisKPK"
 include(":app")
 enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
