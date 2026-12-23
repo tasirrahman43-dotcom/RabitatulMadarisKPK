@@ -25,3 +25,4 @@ dependencyResolutionManagement {
 rootProject.name = "Rabitatul Madaris KPK"
 
 include(":app")
+enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
