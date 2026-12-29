@@ -1,41 +1,71 @@
 {
   "project_info": {
-    "project_number": "791824265351",
-    "project_id": "gen-lang-client-0383736720",
-    "storage_bucket": "gen-lang-client-0383736720.firebasestorage.app"
+    "project_number": "594794830537",
+    "firebase_url": "https://rabitatul-madaris-kpk-default-rtdb.firebaseio.com",
+    "project_id": "rabitatul-madaris-kpk",
+    "storage_bucket": "rabitatul-madaris-kpk.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:791824265351:android:8db8f456e1fb835a784822",
+        "mobilesdk_app_id": "1:594794830537:android:44512e32516566f4878b18",
         "android_client_info": {
           "package_name": "com.aistudio.rabitatulmadariskpk.rmkpka"
         }
       },
       "oauth_client": [
         {
-          "client_id": "791824265351-qpj4hmch0748gbl0cv2kp6pkae0hghve.apps.googleusercontent.com",
+          "client_id": "594794830537-340ls7ln82ba7f10et432bcg6e4dfd5g.apps.googleusercontent.com",
           "client_type": 1,
           "android_info": {
             "package_name": "com.aistudio.rabitatulmadariskpk.rmkpka",
-            "certificate_hash": "34e4a0e2e51e9f20ccd7f9e1bde9abd568af3b66"
+            "certificate_hash": "dc39723629dd5b81607c497b5342fad4e2b07bd2"
           }
         },
         {
-          "client_id": "791824265351-7lpic53qnv91j480gm2gltr34j3i2qqp.apps.googleusercontent.com",
+          "client_id": "594794830537-cag7m1v3f5rdffpshbpot361o17c6umt.apps.googleusercontent.com",
           "client_type": 3
         }
       ],
       "api_key": [
         {
-          "current_key": "AIzaSyBf2GZmwvlyAEpSivKZdLncH5FePlmXNrU"
+          "current_key": "AIzaSyDI-invqChbz1Y2lwgH-0B4MAyFRoDzEzE"
         }
       ],
       "services": {
         "appinvite_service": {
           "other_platform_oauth_client": [
             {
-              "client_id": "791824265351-7lpic53qnv91j480gm2gltr34j3i2qqp.apps.googleusercontent.com",
+              "client_id": "594794830537-cag7m1v3f5rdffpshbpot361o17c6umt.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:594794830537:android:dbe389548ae60731878b18",
+        "android_client_info": {
+          "package_name": "com.rabitatulmadaris.kpk"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "594794830537-cag7m1v3f5rdffpshbpot361o17c6umt.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDI-invqChbz1Y2lwgH-0B4MAyFRoDzEzE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "594794830537-cag7m1v3f5rdffpshbpot361o17c6umt.apps.googleusercontent.com",
               "client_type": 3
             }
           ]
